@@ -13,7 +13,7 @@ AhmarPhone 17 runs a real Android 17 phone on your PC. Install any app from the 
 
 ## Download
 
-Go to the [Releases page](https://github.com/ahmermustafa/AhmarPhone17/releases) and download the latest `AhmarPhone17-Setup-vXX.zip` file.
+Download **`AhmarPhone17-Setup-v35.zip`** from this repository (it is in the file list above), or from the [Releases page](https://github.com/ahmermustafa/AhmarPhone17/releases).
 
 > The release zip is the only file you need. Do not download the source code unless you want to build it yourself.
 
